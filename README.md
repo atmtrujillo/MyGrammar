@@ -2,6 +2,10 @@
 
 A native, zero-dependency macOS 14+ menu bar grammar & tone assistant powered by the Google Gemini REST API (`SwiftUI`, `AppKit`, `Carbon`, `ApplicationServices`, `Security`, `ServiceManagement`).
 
+![MyGrammar Demo](docs/demo.gif)
+
+*[Download silent HD demo video (MP4, no audio)](docs/demo.mp4)*
+
 ## Features
 - **Menu-Bar-Only Agent (`LSUIElement = true`)**: Runs cleanly in the menu bar (`text.badge.checkmark` / `ellipsis.circle`) with no Dock icon.
 - **Floating Diff Popover (`NSPanel`)**: Pressing **`⌘⇧G`** captures your highlighted text, restores your clipboard immediately, and opens a borderless floating panel near your mouse cursor without stealing focus from your active editor.
